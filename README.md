@@ -2,7 +2,7 @@
 
 **Leslie Yarbrough** — Independent Researcher, Antioch, TN
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.INSERT_DOI.svg)](https://doi.org/10.5281/zenodo.INSERT_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21479940.svg)](https://doi.org/10.5281/zenodo.21479940)
 
 Canonical analysis and manuscript for the paper "Host-Mass Dependence of
 Planetary Near-Commensurability Varies with Dynamical Order."
@@ -63,7 +63,7 @@ system, and requires every included system to receive exactly 2000 draws.
   title        = {{Host-Mass Dependence of Planetary Near-Commensurability
                    Varies with Dynamical Order}},
   year         = 2026,
-  doi          = {10.5281/zenodo.INSERT_DOI},
+  doi          = {10.5281/zenodo.21479940},
   publisher    = {Zenodo},
   note         = {Frozen NASA Exoplanet Archive catalog 2026-04-27}
 }
